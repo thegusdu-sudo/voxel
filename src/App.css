@@ -1,0 +1,10 @@
+import {
+  useRef,
+  useEffect
+}
+
+from 'react';
+
+// This file is no longer needed in its original form, 
+// so we will just empty it or delete it later. 
+// For now, making it empty to avoid import errors if it's referenced.
